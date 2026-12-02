@@ -12,7 +12,7 @@
 **Digital Artist**, currently studying `Python` and working with **Pixel Art**. My goal is to become **proficient in Java** and eventually contribute to the programming and development of my own game.
 
 My current projects include **NFF** and **PWO**. One of my biggest passion projects is **Kingdom of Pixels**, an indie game where I dedicate much of my creativity and effort. You can also explore some of my work on my 
-[Behance Profile](https://www.behance.net/gallery/162429951/Kingdom-of-Pixels-2D-Game-online)
+[Behance Profile](https://www.behance.net/gallery/162429951/Kingdom-of-Pixels-2D-Game-online).
 
 **You can also find me on my other platforms.**
 <br>
